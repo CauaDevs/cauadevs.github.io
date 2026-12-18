@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Central Sport Club | A Patativa do Agreste, Caruaru, PE</title>
+    <meta
+      name="description"
+      content="Site oficial do Central Sport Club, a Patativa do Agreste. Desde 1919, Caruaru veste preto e branco: história, elenco, Lacerdão, sócio-torcedor e loja oficial."
+    />
+    <meta name="theme-color" content="#0b0b0b" />
+    <link rel="icon" type="image/webp" href="/images/marca/escudo-pequeno.webp" />
+    <!-- A foto do hero só existe na home: nas páginas internas o preload baixava 50 KB à toa. -->
+    <script>
+      if (location.pathname === '/') {
+        var l = document.createElement('link');
+        l.rel = 'preload';
+        l.as = 'image';
+        l.href = '/images/hero/comemoracao-pb.webp';
+        l.setAttribute('fetchpriority', 'high');
+        document.head.appendChild(l);
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-ZGUlH3Ia.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D7gsSamS.css">
+  </head>
+  <body>
+    <div id="raiz"></div>
+  </body>
+</html>
